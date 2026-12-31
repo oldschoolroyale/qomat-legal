@@ -1,2 +1,3 @@
 # qomat-legal
-Qomat: privacy policy and terms
+
+Политика конфиденциальности и условия Qomat: https://oldschoolroyale.github.io/qomat-legal/
